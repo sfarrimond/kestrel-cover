@@ -1,0 +1,22 @@
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  color: #14161a;
+  line-height: 1.6;
+}
+
+header, main {
+  max-width: 44rem;
+  margin: 0 auto;
+  padding: 1.5rem;
+}
+
+.logo {
+  font-weight: 700;
+  color: #0b5d63;
+}
+
+h1 {
+  font-size: 2.4rem;
+  line-height: 1.1;
+}
