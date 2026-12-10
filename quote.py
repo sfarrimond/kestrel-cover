@@ -4,7 +4,7 @@ import argparse
 BASE_MONTHLY = 6.00      # dollars per month for every policy
 RATE_PER_1000 = 0.85     # dollars per month for each $1,000 of belongings
 BIKE_ADD_ON = 2.50       # dollars per month to cover one bicycle
-DEDUCTIBLE_DISCOUNT = {250: 0.00, 500: 0.50, 1000: 0.20}
+DEDUCTIBLE_DISCOUNT = {250: 0.00, 500: 0.10, 1000: 0.20}
 
 
 def monthly_premium(contents_value, deductible=500, bike=False):
