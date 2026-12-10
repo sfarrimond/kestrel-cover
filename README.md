@@ -1,5 +1,7 @@
 # Kestrel Cover
 
+![CI](https://github.com/sfarrimond/kestrel-cover/actions/workflows/ci.yml/badge.svg)
+
 Simple renters insurance for college students.
 
 This repository holds:
