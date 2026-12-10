@@ -12,3 +12,5 @@ This repository holds:
 ## Working on the website
 
 Open `index.html` in a browser. There is no build step.
+
+Contact: hello@kestrelcover.example
