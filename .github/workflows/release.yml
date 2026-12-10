@@ -1,0 +1,28 @@
+name: Release
+
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the code
+        uses: actions/checkout@v7
+
+      - name: Bundle the website
+        run: zip -r "kestrel-site-$GITHUB_REF_NAME.zip" site
+
+      - name: Create the github release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: >
+          gh release create "$GITHUB_REF_NAME"
+          "kestrel-site-$GITHUB_REF_NAME.zip"
+          --title "Kestral Cover $GITHUB_REF_NAME"
+          --generate-notes
+          --verify-tag
