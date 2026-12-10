@@ -14,3 +14,13 @@ This repository holds:
 Open `index.html` in a browser. There is no build step.
 
 Contact: hello@kestrelcover.example
+
+## Quote tool
+
+```
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements-dev.txt
+python3 quote.py 10000 --bike
+pytest
+```
