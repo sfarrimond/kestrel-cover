@@ -1,0 +1,10 @@
+# macOS
+.DS_Store
+
+# Secrets never go in Git
+.env
+
+# Python (used from Module 7)
+.venv/
+__pycache__/
+.pytest_cache/
